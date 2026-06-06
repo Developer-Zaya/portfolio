@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.sesskey
+*.log
+portfolio.db
+portfolio.db-wal
+portfolio.db-shm
